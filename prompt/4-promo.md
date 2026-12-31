@@ -38,7 +38,7 @@ Benar kalau: Ada video-katalog-musik.mp4 di folder hasil.
 
 ## 3. Ganti gayanya
 
-Mau warna atau huruf lain? Minta perubahan kecil kayak ini. Meniru gaya dari [video.byap.dev](https://video.byap.dev/) juga bisa, tapi tokennya jauh lebih banyak.
+Mau warna atau huruf lain? Minta perubahan kecil kayak ini. Mau gaya yang beda sama sekali? Lanjut ke [Video bergaya](7-video-bergaya.md).
 
 ```text
 Di video-katalog/index.html, ubah nama barang jadi merah tua dan sedikit lebih besar.
