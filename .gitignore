@@ -1,0 +1,8 @@
+.DS_Store
+.env
+node_modules/
+toko-contoh/hasil/*
+!toko-contoh/hasil/BACA.txt
+toko-contoh/bahan/foto-sku/
+toko-contoh/musik/
+toko-contoh/video-katalog/
