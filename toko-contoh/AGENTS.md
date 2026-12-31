@@ -11,7 +11,7 @@
 
 ## Video dengan gaya dari ai-video-library
 
-Folder `ai-video-library` berisi ratusan adegan, teks bergerak, musik, dan suara siap pakai. Jangan membaca isi folder itu dan jangan membuka `gaya.py`. Cukup jalankan perintahnya.
+Folder `ai-video-library` berisi ratusan adegan, teks bergerak, musik, dan suara siap pakai. Jangan membaca isi folder itu dan jangan membuka `gaya.py`. Cukup jalankan perintahnya. Kalau perintahnya berhasil, langsung laporkan. Jangan memeriksa ulang gambar, huruf, atau ukurannya, karena aku yang menonton.
 
 **Kalau aku tidak menyebut gaya tertentu**, satu perintah ini sudah mengerjakan semuanya: memotong latar foto, mengisi adegan, dan memasang musik.
 
@@ -27,3 +27,11 @@ Folder `ai-video-library` berisi ratusan adegan, teks bergerak, musik, dan suara
 2. `uv run gaya.py potong bahan/foto/<file>`, lalu `uv run gaya.py ambil <kode> --nama <nama>` untuk tiap adegan.
 3. Salin foto dari `hasil/potong` ke `hasil/gaya/<nama>/foto`. Ubah **hanya** blok `CONFIG` di `hasil/gaya/<nama>/index.html`. Semua tulisan, nama, dan angka contoh wajib diganti, sependek contohnya.
 4. `uv run gaya.py jadi <nama> <nama> --musik <kode mus-...> --keluar hasil/<judul>.mp4`.
+
+**Perintah lain di `gaya.py`:**
+
+- `uv run gaya.py tempel <nama> <video> --mulai <detik>`: menempelkan gaya teks (`cap-...`, sudah di-`ambil` dan CONFIG-nya diisi) di atas video. Hasilnya `hasil/<video>-teks.mp4`.
+- `uv run gaya.py efek <video> <kode sfx>@<detik> ...`: memasang efek suara. Hasilnya `hasil/<video>-efek.mp4`.
+- `uv run gaya.py film <kode starter-...>`: menyalin film utuh. Isi CONFIG-nya, lalu jalankan lagi dengan `--jadi`.
+- `uv run gaya.py latar <kode bg-...> bahan/foto/<file> --judul "Jaket denim" --keluar hasil/latar.mp4`: foto barang di atas latar bergaya. Sekali jalan, tidak perlu `potong` atau `ambil` dulu.
+- Gambar tempelan (`asset-...`): `uv run ai-video-library/skill/scripts/lib.py use <kode> hasil/aset`.

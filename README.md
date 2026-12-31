@@ -2,9 +2,9 @@
 
 Foto dan video jualan dari bahan seadanya, dikerjakan AI di laptopmu. Dibuat untuk pemilik toko baju yang belum pernah pakai AI.
 
-Di dalamnya ada 279 animasi, 33 tema, 31 gaya teks, 46 musik, dan 43 efek suara. Pilih yang kamu suka, foto barangmu yang masuk ke situ.
+Satu paket dengan **[AI Video Library](https://github.com/Aaryan6/ai-video-library)** karya Aaryan6: 31 gaya teks, 279 animasi, 33 tema, 10 latar, 100 gambar, 43 efek suara, 46 musik, dan 26 skill. Galerinya sudah ada di dalam, tutorialnya bahasa Indonesia.
 
-**[Unduh ZIP](https://github.com/tokenomixai/konten-toko/archive/refs/heads/main.zip)** · [Panduan bergambar](https://tokenomixai.com/panduan/toko)
+**[Unduh ZIP](https://github.com/tokenomixai/konten-toko/archive/refs/heads/main.zip)** · [Tutorial galeri lengkap](prompt/8-galeri-lengkap.md) · [Panduan bergambar](https://tokenomixai.com/panduan/toko) · [Repo galeri asli](https://github.com/Aaryan6/ai-video-library) · [Lihat galeri online](https://video.byap.dev/)
 
 ![Delapan belas contoh gaya dari galeri](gambar/galeri.jpg)
 
@@ -49,18 +49,20 @@ File utuhnya ada di [contoh-hasil](contoh-hasil).
 
 ## Isi galerinya
 
-Buka `toko-contoh/ai-video-library/index.html` dengan klik dua kali. Semua bisa dilihat dan didengar dulu, tanpa internet.
+Buka `toko-contoh/ai-video-library/index.html` dengan klik dua kali. Semua bisa dilihat dan didengar dulu, tanpa internet. Klik nama bagian untuk tutorialnya.
 
 | Bagian | Jumlah | Gunanya |
 |---|---|---|
-| Animations | 279 | Adegan siap isi: pembuka, foto barang, perbandingan, angka, penutup. 239 tegak untuk Reels, sisanya melebar |
-| Captions | 31 | Gaya teks bergerak |
-| Themes | 33 | Satu paket warna, huruf, dan gerakan |
-| Backgrounds | 10 | Latar bergerak |
-| Assets | 100 | Gambar tanpa latar dan foto |
-| Sound effects | 43 | Efek suara |
-| Music | 46 | Musik tanpa vokal, buatan AI |
-| Starters | 4 | Video utuh yang tinggal diganti isinya |
+| [Animations](prompt/8-galeri-lengkap.md#2-animations-adegan-siap-isi) | 279 | Adegan siap isi: pembuka, foto barang, perbandingan, angka, penutup. 239 tegak untuk Reels, sisanya melebar |
+| [Captions](prompt/8-galeri-lengkap.md#1-captions-teks-bergerak) | 31 | Gaya teks bergerak |
+| [Themes](prompt/8-galeri-lengkap.md#3-themes-satu-gaya-untuk-semua-video) | 33 | Satu paket warna, huruf, dan gerakan |
+| [Backgrounds](prompt/8-galeri-lengkap.md#4-backgrounds-latar) | 10 | Latar bergerak |
+| [Assets](prompt/8-galeri-lengkap.md#5-assets-gambar-tempelan) | 100 | Gambar tanpa latar dan foto |
+| [Sound effects](prompt/8-galeri-lengkap.md#6-sound-effects-efek-suara) | 43 | Efek suara |
+| [Music](prompt/8-galeri-lengkap.md#7-music-musik-tanpa-vokal) | 46 | Musik tanpa vokal, buatan AI |
+| [Starters](prompt/8-galeri-lengkap.md#8-starters-film-utuh) | 4 | Video utuh yang tinggal diganti isinya |
+| [Skills](prompt/8-galeri-lengkap.md#9-skills-kemampuan-tambahan) | 26 | Kemampuan tambahan untuk AI, dipasang dari pembuatnya |
+| [Guide](prompt/8-galeri-lengkap.md#10-guide-supaya-enak-ditonton) | | Cara membuat video yang enak ditonton |
 
 Galerinya karya [Aaryan6](https://github.com/Aaryan6/ai-video-library), disalin ke sini dengan lisensi MIT. Yang baru dari kami: `gaya.py`, supaya AI bisa langsung mengambil adegan, memotong foto barang, dan menggabungkannya jadi satu video.
 

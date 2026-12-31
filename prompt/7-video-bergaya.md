@@ -1,5 +1,7 @@
 # Video bergaya
 
+Jalan pintas untuk isi galeri. Semua bagiannya dijelaskan di [Galeri lengkap](8-galeri-lengkap.md).
+
 Pilih gaya dari galeri, foto barangmu yang masuk ke dalamnya.
 
 ![Video contoh: pembuka, dua jaket, dan penutup](../gambar/video-bergaya.gif)
@@ -71,3 +73,5 @@ Benar kalau: Nggak ada tulisan yang keluar layar atau tulisan contoh berbahasa I
 - **Nama barang ditolak.** Paling panjang 14 huruf supaya muat. Pendekkan, misalnya "Jaket denim".
 - **Tulisannya keluar layar.** Kata yang panjang sering nggak muat. Bilang: "pakai kata yang lebih pendek".
 - **Gayanya butuh video orang bicara.** Sebagian adegan memang dibuat untuk itu. Pilih yang lain, atau bilang: "cari yang tidak butuh pembicara".
+
+Lanjut: [Galeri lengkap, bagian demi bagian](8-galeri-lengkap.md)
