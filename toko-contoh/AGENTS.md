@@ -11,12 +11,19 @@
 
 ## Video dengan gaya dari ai-video-library
 
-Folder `ai-video-library` berisi ratusan adegan, teks bergerak, musik, dan suara siap pakai. Jangan baca isinya satu per satu dan jangan membuka `catalog.json`, terlalu besar. Semuanya lewat `gaya.py`:
+Folder `ai-video-library` berisi ratusan adegan, teks bergerak, musik, dan suara siap pakai. Jangan membaca isi folder itu dan jangan membuka `gaya.py`. Cukup jalankan perintahnya.
 
-1. `uv run gaya.py cari "product" --di animations` untuk mencari. Pilih yang `9:16` dan `full`. Kata kuncinya bahasa Inggris. Kalau aku menyebut kode (`anim-...`), langsung pakai kode itu.
-2. `uv run gaya.py potong bahan/foto/<file>` untuk foto barang tanpa latar. Hasilnya di `hasil/potong`.
-3. `uv run gaya.py ambil <kode> --nama <nama>` untuk tiap adegan. Satu kode boleh dipakai berkali-kali dengan nama berbeda.
-4. Salin foto ke `hasil/gaya/<nama>/foto`, lalu ubah **hanya** blok `CONFIG` di `hasil/gaya/<nama>/index.html`. Semua tulisan, nama, dan angka contoh wajib diganti. Teks tiap tempat dibuat sependek contohnya, supaya tidak keluar layar.
-5. `uv run gaya.py jadi <nama> <nama> ... --musik <kode mus-...> --keluar hasil/<judul>.mp4` untuk menggabungkan.
+**Kalau aku tidak menyebut gaya tertentu**, satu perintah ini sudah mengerjakan semuanya: memotong latar foto, mengisi adegan, dan memasang musik.
 
-Pasangan yang sudah teruji untuk jualan: `anim-sw-slam-hook` untuk pembuka dan penutup, `anim-cg-object-disc` untuk tiap barang, musik `mus-chillhop-bed`. Pakai ini kalau aku tidak menyebut gaya lain. Dalam satu video, warnanya disamakan. Kalau jenis atau warna barangnya tidak kusebut, tanya aku. Jangan menebak dari foto.
+`uv run gaya.py promo --pembuka "Baru masuk." --barang "IMG_2101.jpg=Jaket denim, biru muda" --barang "IMG_2102.jpg=Jaket kerja, biru tua" --penutup "Mau? DM aja." --warna "#0a6cf0" --musik mus-chillhop-bed --keluar hasil/video-bergaya.mp4`
+
+- Foto diambil dari `bahan/foto`. Format barang: `file=nama, keterangan`. Nama paling panjang 14 huruf.
+- Pembuka dan penutup dua atau tiga kata pendek.
+- Kalau jenis atau warna barangnya tidak kusebut, tanya aku. Jangan menebak dari foto.
+
+**Kalau aku memilih gaya dari galeri:**
+
+1. Cari kodenya: `uv run gaya.py cari "<judul atau kata Inggris>" --di animations`. Pilih yang `9:16` dan `full`.
+2. `uv run gaya.py potong bahan/foto/<file>`, lalu `uv run gaya.py ambil <kode> --nama <nama>` untuk tiap adegan.
+3. Salin foto dari `hasil/potong` ke `hasil/gaya/<nama>/foto`. Ubah **hanya** blok `CONFIG` di `hasil/gaya/<nama>/index.html`. Semua tulisan, nama, dan angka contoh wajib diganti, sependek contohnya.
+4. `uv run gaya.py jadi <nama> <nama> --musik <kode mus-...> --keluar hasil/<judul>.mp4`.

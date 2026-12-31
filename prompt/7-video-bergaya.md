@@ -34,7 +34,8 @@ Ganti bagian ini dengan punyamu:
 - Barang 2: `IMG_2102.jpg = jaket kerja, biru tua`
 - Pembuka: `Baru masuk.`
 - Penutup: `Mau? DM aja.`
-- Gaya: `pilihan yang sudah teruji`
+- Gaya: `pilihan yang sudah teruji`, atau judul dari galeri
+- Kode musik: `mus-chillhop-bed`
 
 ```text
 Bikin video bergaya dari ai-video-library, ikuti AGENTS.md.
@@ -45,6 +46,7 @@ Barang di bahan/foto:
 Pembuka: Baru masuk.
 Penutup: Mau? DM aja.
 Gaya: pilihan yang sudah teruji
+Musik: mus-chillhop-bed
 
 Tulisan tiap barang cukup jenis dan warna yang kutulis di atas. Jangan mengarang harga, ukuran, atau kondisi.
 Simpan ke hasil/video-bergaya.mp4, lalu berhenti.
@@ -66,5 +68,6 @@ Benar kalau: Nggak ada tulisan yang keluar layar atau tulisan contoh berbahasa I
 ## Kalau macet
 
 - **Ada tulisan yang bukan punyamu.** Itu tulisan contoh dari galeri. Bilang: "ganti semua tulisan contoh di CONFIG".
+- **Nama barang ditolak.** Paling panjang 14 huruf supaya muat. Pendekkan, misalnya "Jaket denim".
 - **Tulisannya keluar layar.** Kata yang panjang sering nggak muat. Bilang: "pakai kata yang lebih pendek".
 - **Gayanya butuh video orang bicara.** Sebagian adegan memang dibuat untuk itu. Pilih yang lain, atau bilang: "cari yang tidak butuh pembicara".
