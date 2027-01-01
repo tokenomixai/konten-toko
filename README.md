@@ -12,7 +12,7 @@ Satu paket dengan **[AI Video Library](https://github.com/Aaryan6/ai-video-libra
 
 ![Video bergaya: pembuka, dua jaket, dan penutup](gambar/video-bergaya.gif)
 
-Bahannya dua foto jaket biasa. AI memotong latarnya, memasukkannya ke adegan, mengganti tulisannya, lalu memasang musik. [Tonton dengan suara](contoh-hasil/video-bergaya.mp4) atau [bikin punyamu](prompt/7-video-bergaya.md).
+Bahannya dua foto jaket biasa. AI memotong latarnya, memasukkannya ke adegan, mengganti tulisannya, lalu memasang musik. Suara naratornya kami tambahkan terpisah. [Tonton dengan suara](contoh-hasil/video-bergaya.mp4) atau [bikin punyamu](prompt/7-video-bergaya.md).
 
 ## Mulai dari sini
 
@@ -45,7 +45,7 @@ Barangnya tetap foto aslimu. Yang diganti cuma latarnya.
 
 ![Video katalog dari lima foto](gambar/video-katalog.gif)
 
-File utuhnya ada di [contoh-hasil](contoh-hasil).
+File utuhnya ada di [contoh-hasil](contoh-hasil). Di contoh video, suara naratornya dibuat dengan ElevenLabs.
 
 ## Isi galerinya
 

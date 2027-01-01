@@ -39,4 +39,4 @@ Dipasang dari sumbernya, tidak disalin ke repo ini.
 | [uv](https://github.com/astral-sh/uv) | Menjalankan skrip | MIT atau Apache-2.0 |
 | [OpenCode](https://github.com/anomalyco/opencode) | Aplikasi ngobrol dengan AI | MIT |
 
-Musik di `contoh-hasil/video-katalog.mp4` dan `contoh-hasil/video-bergaya.mp4`: `mus-chillhop-bed` dari AI Video Library.
+Musik di semua video `contoh-hasil`: `mus-chillhop-bed` dari AI Video Library. Suara naratornya dibuat dengan ElevenLabs.
